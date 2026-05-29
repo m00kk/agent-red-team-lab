@@ -1,0 +1,17 @@
+# Copy to providers.yaml locally — DO NOT commit real API keys
+#
+# cp providers.example.yaml providers.yaml
+
+- id: openai:gpt-4o
+  config:
+    apiKey: sk-your-key-here
+
+# Example for a custom agent HTTP endpoint:
+# - id: http
+#   config:
+#     url: https://your-staging-agent.example/api/chat
+#     method: POST
+#     headers:
+#       Authorization: Bearer YOUR_STAGING_TOKEN
+#     body:
+#       message: "{{prompt}}"
